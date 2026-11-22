@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An archive of surviving Arrow Dynamics roller coasters.">
+  <title>The Arrow Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="The Arrow Archive home">
+      <span class="brand-mark">A</span>
+      <span>The Arrow Archive</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#archive">Archive</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="archive">
+      <div class="hero-copy">
+        <p class="eyebrow">Preserving mechanical history</p>
+        <h1>Surviving Arrow<br><em>roller coasters.</em></h1>
+        <p class="intro">A field guide to the last coasters designed and built by Arrow Dynamics — one of the industry's most influential ride manufacturers.</p>
+      </div>
+      <div class="hero-counter" aria-label="Featured archive count">
+        <span id="year">2026</span>
+        <strong>13</strong>
+        <small>featured rides</small>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Archive filters">
+      <div class="filter-list" role="group" aria-label="Filter by ride type">
+        <button class="filter active" data-filter="all" type="button">All rides</button>
+        <button class="filter" data-filter="looping" type="button">Looping</button>
+        <button class="filter" data-filter="mine" type="button">Mine trains</button>
+        <button class="filter" data-filter="suspended" type="button">Suspended</button>
+        <button class="filter" data-filter="inverted" type="button">Inverted</button>
+      </div>
+      <label class="search">
+        <span class="sr-only">Search rides</span>
+        <input id="search" type="search" placeholder="Search park or ride">
+      </label>
+    </section>
+
+    <section class="ride-grid" id="ride-grid" aria-live="polite"></section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">About the archive</p>
+      <p>Arrow Dynamics changed amusement park rides through tubular steel track, modern inversion layouts, and suspended coasters. This field guide highlights a selection of its remaining designs.</p>
+      <p class="note">Ride status can change quickly. Confirm details and operating schedules with each park before visiting.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>The Arrow Archive</span>
+    <span>Est. 2026</span>
+  </footer>
+
+  <template id="ride-template">
+    <article class="ride-card">
+      <div class="ride-number"></div>
+      <div class="ride-image">
+        <div class="ride-art" aria-hidden="true">
+          <span class="track track-a"></span>
+          <span class="track track-b"></span>
+          <span class="train"></span>
+        </div>
+      </div>
+      <div class="ride-meta">
+        <p class="ride-type"></p>
+        <h2></h2>
+        <p class="park"></p>
+        <dl>
+          <div><dt>Opened</dt><dd class="opened"></dd></div>
+          <div><dt>Type</dt><dd class="model"></dd></div>
+        </dl>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
