@@ -172,6 +172,22 @@ h1 em {
   display: grid;
   place-items: center;
   overflow: hidden;
+  position: relative;
+}
+
+.ride-photo {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.ride-photo[hidden] { display: none; }
+
+.ride-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
 }
 
 .ride-art {
@@ -183,6 +199,8 @@ h1 em {
     linear-gradient(rgba(32,32,29,.08) 1px, transparent 1px) 0 0 / 22px 22px;
   transform: skewY(-7deg);
 }
+
+.ride-art[hidden] { display: none; }
 
 .track {
   position: absolute;
