@@ -69,13 +69,15 @@ const rides = [
 const grid = document.querySelector("#ride-grid");
 const template = document.querySelector("#ride-template");
 let activeFilter = "all";
+let activeStatus = "all";
 
 function render() {
   const query = document.querySelector("#search").value.trim().toLowerCase();
   const filtered = rides.filter((ride) => {
     const matchesFilter = activeFilter === "all" || ride.category === activeFilter;
+    const matchesStatus = activeStatus === "all" || ride.status === activeStatus;
     const haystack = `${ride.name} ${ride.park} ${ride.city}`.toLowerCase();
-    return matchesFilter && haystack.includes(query);
+    return matchesFilter && matchesStatus && haystack.includes(query);
   });
 
   grid.replaceChildren();
@@ -120,4 +122,8 @@ document.querySelectorAll(".filter").forEach((button) => {
 });
 
 document.querySelector("#search").addEventListener("input", render);
+document.querySelector("#status-filter").addEventListener("change", (event) => {
+  activeStatus = event.target.value;
+  render();
+});
 render();

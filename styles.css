@@ -129,6 +129,24 @@ h1 em {
 }
 .filter.active { background: var(--ink); color: white; }
 
+.filter-tools {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-filter select {
+  min-width: 140px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 10px 34px 10px 14px;
+  font: 700 12px "Manrope", sans-serif;
+  cursor: pointer;
+  outline: none;
+}
+
 .search input {
   width: 210px;
   border: 0;
@@ -301,6 +319,8 @@ footer {
   h1 { font-size: clamp(48px, 16vw, 72px); }
   .hero-counter { display: none; }
   .controls { align-items: flex-start; flex-direction: column; }
+  .filter-tools { width: 100%; flex-direction: column; align-items: stretch; }
+  .status-filter select { width: 100%; }
   .search, .search input { width: 100%; }
   .ride-card { grid-template-columns: 42px 34% 1fr; min-height: 250px; }
   .ride-meta { padding: 22px 14px 18px; }

@@ -44,10 +44,20 @@
         <button class="filter" data-filter="suspended" type="button">Suspended</button>
         <button class="filter" data-filter="other" type="button">Other</button>
       </div>
-      <label class="search">
-        <span class="sr-only">Search rides</span>
-        <input id="search" type="search" placeholder="Search park or ride">
-      </label>
+      <div class="filter-tools">
+        <label class="status-filter">
+          <span class="sr-only">Filter by status</span>
+          <select id="status-filter" aria-label="Filter by status">
+            <option value="all">All statuses</option>
+            <option value="Operating">Operating</option>
+            <option value="SBNO">SBNO</option>
+          </select>
+        </label>
+        <label class="search">
+          <span class="sr-only">Search rides</span>
+          <input id="search" type="search" placeholder="Search park or ride">
+        </label>
+      </div>
     </section>
 
     <section class="ride-grid" id="ride-grid" aria-live="polite"></section>
