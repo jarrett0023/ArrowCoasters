@@ -43,27 +43,24 @@
     </section>
 
     <section class="controls" aria-label="Archive filters">
-      <div class="filter-list" role="group" aria-label="Filter by ride type">
-        <button class="filter active" data-filter="all" type="button">All rides</button>
-        <button class="filter" data-filter="looping" type="button">Looping</button>
-        <button class="filter" data-filter="mine" type="button">Mine trains</button>
-        <button class="filter" data-filter="suspended" type="button">Suspended</button>
-        <button class="filter" data-filter="other" type="button">Other</button>
+      <div class="filter-groups">
+        <div class="filter-list" role="group" aria-label="Filter by ride type">
+          <button class="filter type-filter active" data-filter="all" type="button">All rides</button>
+          <button class="filter type-filter" data-filter="looping" type="button">Looping</button>
+          <button class="filter type-filter" data-filter="mine" type="button">Mine trains</button>
+          <button class="filter type-filter" data-filter="suspended" type="button">Suspended</button>
+          <button class="filter type-filter" data-filter="other" type="button">Other</button>
+        </div>
+        <div class="filter-list" role="group" aria-label="Filter by status">
+          <button class="filter status-filter active" data-status="all" type="button">All statuses</button>
+          <button class="filter status-filter" data-status="Operating" type="button">Operating</button>
+          <button class="filter status-filter" data-status="SBNO" type="button">SBNO</button>
+        </div>
       </div>
-      <div class="filter-tools">
-        <label class="status-filter">
-          <span class="sr-only">Filter by status</span>
-          <select id="status-filter" aria-label="Filter by status">
-            <option value="all">All statuses</option>
-            <option value="Operating">Operating</option>
-            <option value="SBNO">SBNO</option>
-          </select>
-        </label>
-        <label class="search">
-          <span class="sr-only">Search rides</span>
-          <input id="search" type="search" placeholder="Search park or ride">
-        </label>
-      </div>
+      <label class="search">
+        <span class="sr-only">Search rides</span>
+        <input id="search" type="search" placeholder="Search park or ride">
+      </label>
     </section>
 
     <section class="ride-grid" id="ride-grid" aria-live="polite"></section>

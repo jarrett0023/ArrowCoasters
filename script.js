@@ -117,18 +117,23 @@ function render() {
   });
 }
 
-document.querySelectorAll(".filter").forEach((button) => {
+document.querySelectorAll(".type-filter").forEach((button) => {
   button.addEventListener("click", () => {
-    document.querySelectorAll(".filter").forEach((item) => item.classList.remove("active"));
+    document.querySelectorAll(".type-filter").forEach((item) => item.classList.remove("active"));
     button.classList.add("active");
     activeFilter = button.dataset.filter;
     render();
   });
 });
 
-document.querySelector("#search").addEventListener("input", render);
-document.querySelector("#status-filter").addEventListener("change", (event) => {
-  activeStatus = event.target.value;
-  render();
+document.querySelectorAll(".status-filter").forEach((button) => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".status-filter").forEach((item) => item.classList.remove("active"));
+    button.classList.add("active");
+    activeStatus = button.dataset.status;
+    render();
+  });
 });
+
+document.querySelector("#search").addEventListener("input", render);
 render();
