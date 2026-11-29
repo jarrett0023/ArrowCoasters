@@ -71,6 +71,11 @@ const template = document.querySelector("#ride-template");
 let activeFilter = "all";
 let activeStatus = "all";
 
+const operatingCount = rides.filter((ride) => ride.status === "Operating").length;
+const sbnoCount = rides.filter((ride) => ride.status === "SBNO").length;
+document.querySelector("#operating-count").textContent = operatingCount;
+document.querySelector("#sbno-count").textContent = sbnoCount;
+
 function render() {
   const query = document.querySelector("#search").value.trim().toLowerCase();
   const filtered = rides.filter((ride) => {
