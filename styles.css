@@ -251,6 +251,16 @@ h1 em {
   line-height: 1;
   letter-spacing: -0.04em;
 }
+.ride-name {
+  color: inherit;
+  text-decoration: none;
+}
+.ride-name[href]:hover {
+  color: var(--orange);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
 .park { margin: 0 0 22px; color: #77776f; font-size: 13px; }
 dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 dt { color: #77776f; font-family: "DM Mono", monospace; font-size: 9px; text-transform: uppercase; }
