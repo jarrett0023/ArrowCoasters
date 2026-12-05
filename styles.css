@@ -262,6 +262,13 @@ h1 em {
   text-underline-offset: 4px;
 }
 .park { margin: 0 0 22px; color: #77776f; font-size: 13px; }
+.ride-note {
+  margin: -12px 0 18px;
+  color: #77776f;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.ride-note[hidden] { display: none; }
 dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 dt { color: #77776f; font-family: "DM Mono", monospace; font-size: 9px; text-transform: uppercase; }
 dd { margin: 5px 0 0; font-size: 12px; font-weight: 700; }
