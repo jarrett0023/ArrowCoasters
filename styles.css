@@ -303,6 +303,81 @@ footer {
   color: #77776f;
 }
 
+.history-hero {
+  min-height: 330px;
+  display: flex;
+  align-items: flex-end;
+  padding: 70px 5vw 55px;
+  border-bottom: 1px solid var(--line);
+}
+
+.history-hero h1 {
+  max-width: 760px;
+}
+
+.history-hero h1 em {
+  display: block;
+}
+
+.history-intro {
+  max-width: 780px;
+  margin: 32px 0 0;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.timeline {
+  border-bottom: 1px solid var(--line);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 180px 210px 1fr;
+  gap: 32px;
+  min-height: 190px;
+  padding: 42px 5vw;
+  border-bottom: 1px solid var(--line);
+}
+
+.timeline-item:last-child {
+  border-bottom: 0;
+}
+
+.timeline-year {
+  color: var(--orange);
+  font-family: "DM Mono", monospace;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.timeline-item h2 {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 42px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.timeline-item p {
+  margin: 0;
+  max-width: 700px;
+  color: #77776f;
+  line-height: 1.7;
+}
+
+.history-note {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 32px;
+  padding: 70px 5vw;
+  border-bottom: 1px solid var(--line);
+}
+
+.history-note p {
+  margin: 0;
+  max-width: 780px;
+  line-height: 1.7;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -321,10 +396,12 @@ footer {
   .hero { grid-template-columns: 1fr 120px; }
   .about { grid-template-columns: 140px 1fr; }
   .about .note { grid-column: 2; }
+  .timeline-item { grid-template-columns: 140px 180px 1fr; }
 }
 
 @media (max-width: 620px) {
   .topbar { height: 70px; }
+  nav { gap: 18px; }
   nav a:first-child { display: none; }
   .hero { grid-template-columns: 1fr; padding-top: 55px; }
   h1 { font-size: clamp(48px, 16vw, 72px); }
@@ -338,4 +415,7 @@ footer {
   dl { grid-template-columns: 1fr; }
   .about { grid-template-columns: 1fr; }
   .about .note { grid-column: 1; }
+  .history-hero { min-height: 280px; padding-top: 55px; }
+  .timeline-item { grid-template-columns: 1fr; gap: 16px; }
+  .history-note { grid-template-columns: 1fr; }
 }
